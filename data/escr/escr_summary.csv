@@ -1,0 +1,12 @@
+Model,Mode,Evidence basis,Overall ESCR (%),Mean question ESCR (%),Supported claims,Total claims,Questions
+ChatGPT-4o,explicit-cot,expected_answer,15.32,18.51,274,1789,560
+ChatGPT-4o,few-shot,expected_answer,14.32,17.31,241,1683,560
+Gemma,explicit-cot,expected_answer,15.15,14.87,338,2231,560
+Gemma,few-shot,expected_answer,9.83,10.32,168,1709,560
+Llama,explicit-cot,expected_answer,14.90,15.82,263,1765,560
+Llama,few-shot,expected_answer,11.30,12.74,155,1372,560
+Qwen,explicit-cot,expected_answer,15.81,18.16,302,1910,560
+Qwen,few-shot,expected_answer,12.11,13.09,195,1610,560
+Vietcuna,explicit-cot,expected_answer,12.33,13.66,189,1533,560
+Vietcuna,few-shot,expected_answer,10.01,12.00,104,1039,560
+Expected answer-source,overall,source_snippet,56.09,59.82,1468,2617,560
